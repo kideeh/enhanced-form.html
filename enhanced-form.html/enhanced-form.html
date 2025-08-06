@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Annual Cultural Day - PLP Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      background-color: maroon;
+      color: white;
+      padding: 20px 10px;
+    }
+
+    header img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    h1, h2 {
+      margin: 0.2em 0;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    table, th, td {
+      border: 1px solid #444;
+      border-collapse: collapse;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    fieldset {
+      margin-bottom: 1em;
+      padding: 1em;
+      border: 1px solid maroon;
+      border-radius: 5px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: maroon;
+    }
+
+    label {
+      display: block;
+      margin-top: 0.5em;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      background-color: maroon;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #f9f9f9;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with School Image -->
+  <header>
+    <img src="school.jfif" alt="School Building">
+    <h1>PLP ACADEMY</h1>
+    <h2>Annual Cultural Day</h2>
+    <p><strong>Date:</strong> 12th October 2025</p>
+  </header>
+
+  <main>
+    <!-- Program Activities -->
+    <section>
+      <h3>Program Activities</h3>
+      <ul>
+        <li>Opening Ceremony</li>
+        <li>Traditional Dance Performances</li>
+        <li>Drama Skits by Students</li>
+        <li>Poetry Recital</li>
+        <li>Guest Speech</li>
+        <li>Closing Remarks</li>
+      </ul>
+    </section>
+
+    <!-- Schedule Table -->
+    <section>
+      <h3>Event Schedule</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Activity</th>
+            <th>Staff in Charge</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>09:00 AM</td>
+            <td>Opening Ceremony</td>
+            <td>Mr. Mwangi</td>
+          </tr>
+          <tr>
+            <td>09:30 AM</td>
+            <td>Traditional Dance</td>
+            <td>Ms. Achieng</td>
+          </tr>
+          <tr>
+            <td>10:30 AM</td>
+            <td>Drama Skits</td>
+            <td>Mr. Otieno</td>
+          </tr>
+          <tr>
+            <td>11:15 AM</td>
+            <td>Poetry Recital</td>
+            <td>Mrs. Wambui</td>
+          </tr>
+          <tr>
+            <td>12:00 PM</td>
+            <td>Guest Speech</td>
+            <td>Principal</td>
+          </tr>
+          <tr>
+            <td>01:00 PM</td>
+            <td>Closing Remarks</td>
+            <td>Event Committee</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Embedded Audio -->
+    <section>
+      <h3>Theme Song</h3>
+      <audio controls>
+        <source src="brain-erosion-343851.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Guest Registration Form -->
+    <section>
+      <h3>Guest Registration Form</h3>
+      <form onsubmit="event.preventDefault(); alert('Thank you for registering!'); this.reset();">
+        
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required maxlength="100">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="07XXXXXXXX" pattern="[0-9]{10}" required>
+          
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+
+        </fieldset>
+
+        <fieldset>
+          <legend>Attendance Information</legend>
+
+          <label for="role">Guest Type:</label>
+          <select id="role" name="role" required>
+            <option value="">--Select Type--</option>
+            <option value="parent">Parent</option>
+            <option value="community">Community Member</option>
+            <option value="donor">Donor</option>
+            <option value="government">Government Representative</option>
+          </select>
+
+          <label>Will you attend?</label>
+          <input type="radio" id="yes" name="attend" value="yes" required>
+          <label for="yes">Yes</label>
+          <input type="radio" id="no" name="attend" value="no">
+          <label for="no">No</label>
+
+          <label for="message">Comments (Optional):</label>
+          <textarea id="message" name="message" placeholder="Any comments..." maxlength="500" rows="4"></textarea>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Your School. All rights reserved.
+  </footer>
+
+</body>
+</html>
